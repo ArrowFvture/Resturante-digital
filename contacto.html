@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurante Digital - Contacto</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="topbar">
+            <span class="logo"> Restaurante <span class="dot">Digital</span></span>
+            <button class="hamburger" id="btnMenu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        </div>
+        <nav id="menu">
+            <ul>
+                <li><a href="inicio.html">Inicio</a></li>
+                <li><a href="index.html">Menú</a></li>
+                <li><a href="promociones.html">Promociones</a></li>
+                <li><a href="contacto.html" style="background: rgba(255,255,255,.10); opacity: 1;">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <p class="eyebrow">Atención al cliente</p>
+        <h1>Contactanos</h1>
+    </section>
+
+    <main class="contact-wrapper" style="padding-bottom: 40px;">
+        <div class="card form-card">
+            <form action="#" method="POST" id="formContacto">
+                
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="juan@correo.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="motivo">Motivo</label>
+                    <select id="motivo" name="motivo" required>
+                        <option value="" disabled selected>Selecciona una opción</option>
+                        <option value="reserva">Reserva de mesa</option>
+                        <option value="sugerencia">Sugerencia</option>
+                        <option value="reclamo">Reclamo</option>
+                        <option value="eventos">Eventos especiales</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos más detalles..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-add btn-submit">Enviar mensaje</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

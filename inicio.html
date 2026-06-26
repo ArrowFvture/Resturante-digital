@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurante Digital - Inicio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="topbar">
+            <span class="logo"> Restaurante <span class="dot">Digital</span></span>
+            <button class="hamburger" id="btnMenu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        </div>
+        <nav id="menu">
+            <ul>
+                <li><a href="inicio.html" style="background: rgba(255,255,255,.10); opacity: 1;">Inicio</a></li>
+                <li><a href="index.html">Menú</a></li>
+                <li><a href="promociones.html">Promociones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" style="text-align: center; padding-top: 60px; padding-bottom: 20px;">
+        <p class="eyebrow">Bienvenido a la nueva experiencia</p>
+        <h1 style="font-size: clamp(2.2rem, 8vw, 3.5rem);">Tu comida favorita,<br>a un toque de distancia</h1>
+        <p style="margin: 16px auto 32px; max-width: 50ch; font-size: 1.1rem;">Olvídate de las filas y las esperas. Pide directamente desde tu mesa, relájate y nosotros hacemos el resto.</p>
+        
+        <a href="index.html" style="text-decoration: none;">
+            <button class="btn-add" style="font-size: 1.2rem; padding: 16px 32px; border-radius: 99px;">Ver el Menú</button>
+        </a>
+    </section>
+
+    <div style="max-width: 1040px; margin: 40px auto 10px; padding: 0 20px;">
+        <h2 style="font-family: 'Fredoka', sans-serif; text-align: center; color: var(--ink);">¿Cómo funciona?</h2>
+    </div>
+
+    <main class="grid" style="padding-bottom: 60px;">
+        
+        <article class="card" style="text-align: center; padding: 32px 20px;">
+            <div class="emoji" style="margin: 0 auto 16px; font-size: 2.5rem;">📱</div>
+            <h3>1. Escanea y entra</h3>
+            <p class="desc">Usa el código QR de tu mesa o entra desde tu celular sin descargar absolutamente nada.</p>
+        </article>
+
+        <article class="card" style="text-align: center; padding: 32px 20px;">
+            <div class="emoji" style="margin: 0 auto 16px; font-size: 2.5rem;">👆</div>
+            <h3>2. Arma tu pedido</h3>
+            <p class="desc">Navega por nuestro menú interactivo y agrega tus platos favoritos con un solo toque.</p>
+        </article>
+
+        <article class="card" style="text-align: center; padding: 32px 20px;">
+            <div class="emoji" style="margin: 0 auto 16px; font-size: 2.5rem;">🍽️</div>
+            <h3>3. ¡A disfrutar!</h3>
+            <p class="desc">Tu pedido llegará directo a tu mesa, recién preparado, calientito y listo para comer.</p>
+        </article>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
